@@ -1,11 +1,11 @@
-21:54:38  start
-21:54:53  event chosen: 1026-cedh-game-universe-franklin
-21:54:53  rounds downloaded, 13749 chars
-21:54:53  json parsed
-21:54:53  date ok 10/26/2026
-21:54:53  thread text built: 8 tables, pending=0, auto=0
-21:54:53  aliases written
-21:54:54  saved
-21:54:54  text loaded into Entry
-21:54:54  calling CommitSession
-21:55:01  done
+23:13:53  start
+23:14:10  event chosen: 112-cedh-game-universe-franklin-2
+23:14:10  rounds downloaded, 5018 chars
+23:14:10  json parsed
+23:14:10  date ok 11/2/2026
+23:14:10  thread text built: 10 tables, pending=0, auto=1
+23:14:11  aliases written
+23:14:12  saved
+23:14:12  text loaded into Entry
+23:14:12  calling CommitSession
+23:14:15  done
